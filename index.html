@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Flight Price Prediction</h1>
+        <form action="/predict" method="POST">
+            <!-- Form fields for input -->
+            <label for="airline">Airline:</label>
+            <input type="text" id="airline" name="airline" placeholder="Airline" required>
+
+            <label for="source_city">Source City:</label>
+            <input type="text" id="source_city" name="source_city" placeholder="Source City" required>
+
+            <label for="departure_time">Departure Time:</label>
+            <input type="text" id="departure_time" name="departure_time" placeholder="Departure Time" required>
+
+            <label for="stops">Stops:</label>
+            <input type="number" id="stops" name="stops" placeholder="Stops" required>
+
+            <label for="arrival_time">Arrival Time:</label>
+            <input type="text" id="arrival_time" name="arrival_time" placeholder="Arrival Time" required>
+
+            <label for="destination_city">Destination City:</label>
+            <input type="text" id="destination_city" name="destination_city" placeholder="Destination City" required>
+
+            <label for="class">Class:</label>
+            <input type="text" id="class" name="class" placeholder="Class" required>
+
+            <label for="duration">Duration (hours):</label>
+            <input type="number" id="duration" name="duration" placeholder="Duration" step="0.01" required>
+
+            <label for="days_left">Days Left:</label>
+            <input type="number" id="days_left" name="days_left" placeholder="Days Left" required>
+
+            <button type="submit">Predict</button>
+        </form>
+    </div>
+</body>
+</html>
